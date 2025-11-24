@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selome Addisu — Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="name"><b>SoLOME ADDISU</b></div>
+      <div class="tag">Information System Student • Web Developer • Graphic Designer</div>
+    </div>
+
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="hobbies.html" class="nav-link">Hobbies</a>
+      <a href="project.html" class="nav-link">Projects</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Hello — I'm <span class="accent typewriter">Solome Addisu</span></h1>
+        <h4 class="lead">Information System student, Web Developer, and Graphic Designer. I build responsive websites, visual brand identities, and creative graphics.</h4>
+
+        <div class="hero-cta">
+          <a class="btn" href="project.html">View Portfolio</a>
+          <a class="btn btn-outline" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait-wrapper">
+          <img src="sp.jpg" alt="Selome Addisu portrait" class="portrait">
+        </div>
+      </div>
+    </section>
+
+    <section class="card-section">
+      <div class="card dark">
+        <h2>About</h2>
+        <p>I specialize in front-end web development and graphic design. I combine technical skills with visual storytelling to create solutions.</p>
+        <a href="about.html" class="link-more">Read more →</a>
+      </div>
+
+      <div class="card">
+        <h2>Services</h2>
+        <ul>
+          <li>Website design & development</li>
+          <li>Branding & graphics</li>
+          <li>Responsive UI & animations</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Contact</h2>
+        <p>Available for freelance or collaboration. Open to internships and creative projects.</p>
+        <a href="contact.html" class="link-more">Get in touch →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>©<span id="year"></span> Selome Addisu - All rights reserved</div>
+
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/selome-addisu-b60654392" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://t.me/Universal2721" target="_blank"><i class="fab fa-telegram"></i></a>
+      <a href="https://www.instagram.com/selina_27.21" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://github.com/addisuselome-lang/portfolio.git" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+  </footer>
+
+
+  
+  <script>
+    const currentPage = window.location.pathname.split("/").pop();
+    document.querySelectorAll(".nav-link").forEach(link => {
+      if (link.getAttribute("href") === currentPage) {
+        link.classList.add("active");
+      }
+    });
+
+    
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

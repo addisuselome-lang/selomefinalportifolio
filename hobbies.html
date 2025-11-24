@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selome Addisu — Hobbies</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="name"><b>SoLOME ADDISU</b></div>
+      <div class="tag">Information System Student • Web Developer • Graphic Designer</div>
+    </div>
+
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="hobbies.html" class="nav-link">Hobbies</a>
+      <a href="project.html" class="nav-link">Projects</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="portfolio-hero">
+      <br><br>
+      <h1>Hobbies</h1>
+
+      <section class="portfolio-grid card-section">
+
+        <article class="work">
+          <a href="#" class="work-thumb">
+            <img src="spiritual.jpg" alt="spritual" />
+          </a>
+          <h3>Spiritual Topics</h3>
+          <p>They keep me balanced, calm, and connected to God.</p>
+        </article>
+
+        <article class="work">
+          <a href="#" class="work-thumb">
+            <img src="learn.jpg" alt="learning new things" />
+          </a>
+          <h3>Learning New Things</h3>
+          <p>It helps me grow and improve myself every day.</p>
+        </article>
+
+        <article class="work">
+          <a href="#" class="work-thumb">
+            <img src="movies.jpg" alt="movies" />
+          </a>
+          <h3>Movies</h3>
+          <p>They entertain me and help me learn new ideas.</p>
+        </article>
+
+        <article class="work">
+          <a href="#" class="work-thumb">
+            <img src="music.jpg" alt="music" />
+          </a>
+          <h3>Music</h3>
+          <p>It relaxes me and gives me inspiration.</p>
+        </article>
+
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> Selome Addisu - All rights reserved</div>
+
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/selome-addisu-b60654392" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://t.me/Universal2721" target="_blank"><i class="fab fa-telegram"></i></a>
+      <a href="https://www.instagram.com/selina_27.21" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://github.com/addisuselome-lang/portfolio.git" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+  </footer>
+
+  
+  <script>
+    const currentPage = window.location.pathname.split("/").pop();
+    document.querySelectorAll(".nav-link").forEach(link => {
+      if (link.getAttribute("href") === currentPage) {
+        link.classList.add("active");
+      }
+    });
+
+    
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

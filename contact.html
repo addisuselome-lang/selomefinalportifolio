@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selome Addisu — Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="brand">
+      <div class="name"><b>SoLOME ADDISU</b></div>
+      <div class="tag">Information System Student • Web Developer • Graphic Designer</div>
+    </div>
+
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="hobbies.html" class="nav-link">Hobbies</a>
+      <a href="project.html" class="nav-link">Projects</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="contact-hero">
+      <br>
+      <br>
+      <h1>Contact</h1>
+      <p class="lead">Want to work together or have a question? Send a message and I'll get back to you.</p>
+    </section>
+
+    <section class="contact-form card-section">
+      <div class="card contact-card">
+        <form id="contactForm" action="#" method="post" onsubmit="return handleForm(event)">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+
+ <button class="btn send-icon" type="submit" aria-label="Send Message">
+  
+   <i class="fab fa-telegram"></i></a>
+</button>
+     </form>
+      </div>
+
+      <div class="card">
+        <h3>Other ways to reach me</h3>
+        <p>Email: <a href="mailto:addisuselome@gmail.com">addisuselome@gmail.com</a></p>
+        <p>Phone: +251 908 071 504</p>
+      </div>
+    </section>
+  </main>
+
+   <footer class="site-footer">
+  <div>©<span id="year-4"></span> Selome Addisu - All rights reserved</div>
+  <div class="socials">
+  <a href="https://www.linkedin.com/in/selome-addisu-b60654392" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+  <a href="https://t.me/Universal2721" target="_blank" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+  <a href="https://www.instagram.com/selina_27.21" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+  <a href="https://github.com/addisuselome-lang/portfolio.git" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+</div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
